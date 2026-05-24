@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASYLAI EVENT</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+-webkit-tap-highlight-color:transparent;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:#f7f1eb;
+color:#4b392f;
+overflow-x:hidden;
+}
+
+.main{
+width:100%;
+max-width:480px;
+margin:auto;
+padding:14px;
+display:flex;
+flex-direction:column;
+gap:16px;
+}
+
+.card{
+background:white;
+border-radius:28px;
+overflow:hidden;
+box-shadow:0 8px 24px rgba(0,0,0,0.07);
+}
+
+.hero{
+height:280px;
+background:
+linear-gradient(rgba(0,0,0,0.42),rgba(0,0,0,0.42)),
+url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1200');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content h1{
+font-family:'Cormorant Garamond',serif;
+font-size:56px;
+letter-spacing:5px;
+color:white;
+margin-bottom:10px;
+}
+
+.hero-content p{
+font-size:15px;
+line-height:1.6;
+color:#f3f3f3;
+}
+
+.quote{
+padding:26px 20px;
+background:linear-gradient(135deg,#fff,#f4e6d9);
+text-align:center;
+}
+
+.quote i{
+font-size:28px;
+color:#c9a35c;
+margin-bottom:15px;
+}
+
+.quote p{
+font-size:15px;
+line-height:1.9;
+font-weight:500;
+color:#5a463c;
+}
+
+.section{
+padding:24px 18px;
+}
+
+.title{
+font-family:'Cormorant Garamond',serif;
+font-size:34px;
+text-align:center;
+margin-bottom:22px;
+color:#4b392f;
+}
+
+.services{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+.service{
+background:#f8f2ec;
+border-radius:22px;
+padding:18px 10px;
+text-align:center;
+transition:0.3s;
+}
+
+.service:hover{
+transform:translateY(-4px);
+}
+
+.service i{
+font-size:30px;
+color:#bb9551;
+margin-bottom:10px;
+}
+
+.service h3{
+font-size:14px;
+line-height:1.4;
+font-weight:600;
+}
+
+.advantages{
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+.adv{
+background:#f8f2ec;
+padding:18px;
+border-radius:20px;
+display:flex;
+align-items:center;
+gap:15px;
+font-weight:600;
+font-size:14px;
+}
+
+.adv i{
+font-size:26px;
+color:#bb9551;
+min-width:30px;
+}
+
+.contact{
+background:
+linear-gradient(rgba(32,22,18,0.75),rgba(32,22,18,0.75)),
+url('https://images.unsplash.com/photo-1505236858219-8359eb29e329?q=80&w=1200');
+background-size:cover;
+background-position:center;
+padding:38px 20px;
+text-align:center;
+color:white;
+}
+
+.contact h2{
+font-family:'Cormorant Garamond',serif;
+font-size:40px;
+margin-bottom:18px;
+}
+
+.contact-info{
+display:flex;
+flex-direction:column;
+gap:14px;
+margin-bottom:20px;
+}
+
+.contact-box{
+background:rgba(255,255,255,0.12);
+backdrop-filter:blur(5px);
+padding:14px;
+border-radius:18px;
+font-size:14px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+}
+
+.contact-box i{
+color:#f5d88f;
+font-size:18px;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+margin-top:10px;
+}
+
+.btn{
+width:48px;
+height:48px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+font-size:20px;
+transition:0.3s;
+}
+
+.gold{
+background:linear-gradient(45deg,#d4af37,#f6e3a1);
+color:#3e2e24;
+}
+
+.white{
+background:white;
+color:#3e2e24;
+}
+
+.footer{
+text-align:center;
+font-size:11px;
+padding:5px;
+color:#8b766a;
+}
+
+.whatsapp{
+position:fixed;
+right:15px;
+bottom:15px;
+width:56px;
+height:56px;
+border-radius:50%;
+background:#25D366;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:26px;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+z-index:999;
+}
+
+@media(max-width:360px){
+
+.hero{
+height:250px;
+}
+
+.hero-content h1{
+font-size:48px;
+}
+
+.title{
+font-size:30px;
+}
+
+.service h3{
+font-size:13px;
+}
+
+.quote p{
+font-size:14px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="main">
+
+<div class="card hero">
+
+<div class="hero-content">
+
+<h1>ASYLAI</h1>
+
+<p>
+Кез келген мерекелік кештің сәнін келтіреміз ✨
+</p>
+
+</div>
+
+</div>
+
+<div class="card quote">
+
+<i class="fa-solid fa-utensils"></i>
+
+<p>
+Қонақ асы мен түрлі мерекелік кештерге дастарханды жоғары деңгейде, 
+әдемі әрі дәмді етіп дайындаймыз.
+</p>
+
+</div>
+
+<div class="card section">
+
+<h2 class="title">Қызметтер</h2>
+
+<div class="services">
+
+<div class="service">
+<i class="fa-regular fa-gem"></i>
+<h3>Құдалық</h3>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-baby"></i>
+<h3>Шілдехана</h3>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-ring"></i>
+<h3>Той</h3>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-cake-candles"></i>
+<h3>Туған күн</h3>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-heart"></i>
+<h3>Сырға салу</h3>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-star"></i>
+<h3>Беташар</h3>
+</div>
+
+</div>
+
+</div>
+
+<div class="card section">
+
+<h2 class="title">Артықшылықтар</h2>
+
+<div class="advantages">
+
+<div class="adv">
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+Әдемі безендіру
+</div>
+
+<div class="adv">
+<i class="fa-solid fa-soap"></i>
+Тазалық
+</div>
+
+<div class="adv">
+<i class="fa-solid fa-champagne-glasses"></i>
+Жоғары сапа
+</div>
+
+</div>
+
+</div>
+
+<div class="card contact">
+
+<h2>Байланыс</h2>
+
+<div class="contact-info">
+
+<div class="contact-box">
+<i class="fa-brands fa-instagram"></i>
+@asilai_19
+</div>
+
+<div class="contact-box">
+<i class="fa-solid fa-phone"></i>
++7 705 387 09 25
+</div>
+
+</div>
+
+<div class="buttons">
+
+<a href="https://instagram.com/asilai_19" class="btn white">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+<a href="https://wa.me/77053870925" class="btn gold">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="footer">
+ASYLAI EVENT © 2026
+</div>
+
+</div>
+
+<a href="https://wa.me/77053870925" class="whatsapp">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
